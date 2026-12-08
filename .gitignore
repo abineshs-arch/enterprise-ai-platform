@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+.coverage
+htmlcov/
+models/*.pt
+models/distilbert/
+.ipynb_checkpoints/
