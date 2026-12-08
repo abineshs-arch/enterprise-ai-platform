@@ -8,3 +8,4 @@ htmlcov/
 models/*.pt
 models/distilbert/
 .ipynb_checkpoints/
+data/processed/
