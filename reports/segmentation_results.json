@@ -1,0 +1,107 @@
+{
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "support_calls",
+    "revenue_2025",
+    "orders_2025",
+    "ticket_count"
+  ],
+  "k_range": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "inertia": [
+    9054.8,
+    7512.5,
+    6585.9,
+    5805.1,
+    5225.8,
+    4892.8,
+    4669.1,
+    4431.9,
+    4219.3
+  ],
+  "silhouette": [
+    0.4102,
+    0.2219,
+    0.2235,
+    0.2235,
+    0.2325,
+    0.2288,
+    0.2278,
+    0.2243,
+    0.216
+  ],
+  "chosen_k": 6,
+  "rule": "best silhouette for k in 3..8",
+  "profile": [
+    {
+      "cluster": 0,
+      "customers": 210,
+      "tenure": 36.51,
+      "monthly_charges": 2967.0,
+      "support_calls": 0.0,
+      "revenue_2025": 150536.64,
+      "tickets": 0.74,
+      "churn_rate": 0.11
+    },
+    {
+      "cluster": 1,
+      "customers": 344,
+      "tenure": 38.18,
+      "monthly_charges": 23282.5,
+      "support_calls": 1.87,
+      "revenue_2025": 147207.78,
+      "tickets": 0.8,
+      "churn_rate": 0.25
+    },
+    {
+      "cluster": 2,
+      "customers": 505,
+      "tenure": 42.08,
+      "monthly_charges": 3143.5,
+      "support_calls": 2.48,
+      "revenue_2025": 162212.68,
+      "tickets": 0.0,
+      "churn_rate": 0.26
+    },
+    {
+      "cluster": 3,
+      "customers": 211,
+      "tenure": 38.04,
+      "monthly_charges": 3651.5,
+      "support_calls": 1.93,
+      "revenue_2025": 0.0,
+      "tickets": 0.69,
+      "churn_rate": 0.3
+    },
+    {
+      "cluster": 4,
+      "customers": 500,
+      "tenure": 41.46,
+      "monthly_charges": 2859.5,
+      "support_calls": 2.47,
+      "revenue_2025": 152255.32,
+      "tickets": 1.48,
+      "churn_rate": 0.28
+    },
+    {
+      "cluster": 5,
+      "customers": 230,
+      "tenure": 6.06,
+      "monthly_charges": 3195.5,
+      "support_calls": 2.2,
+      "revenue_2025": 130118.89,
+      "tickets": 0.81,
+      "churn_rate": 0.44
+    }
+  ]
+}

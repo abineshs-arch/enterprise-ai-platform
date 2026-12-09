@@ -18,7 +18,7 @@ tickets: removed 30 duplicate rows
 tickets: created_at: parsed mixed formats ['%Y-%m-%d %H:%M', '%d-%m-%Y'], 0 unparseable
 tickets: priority: filled 54 missing with 'unknown'
 customers: numeric gaps kept for leakage-free imputation in Module 2: {'tenure_months': 63, 'monthly_charges': 61}
-exchange rates: live rates (HTTP 200), updated Tue, 08 Dec 2026 00:02:31 +0000
+exchange rates: live rates (HTTP 200), updated Wed, 09 Dec 2026 00:02:32 +0000
 INNER join orders x customers: 8737 of 9000 orders matched
 OUTER join check: 60 order customer ids not in CRM, 20 customers with no orders, 1980 in both
 LEFT joins customers + revenue + orders + tickets + manager -> 2000 rows x 21 cols
