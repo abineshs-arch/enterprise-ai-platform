@@ -1,0 +1,28 @@
+{
+  "val_avg_macro_f1": {
+    "SGD": 0.1692,
+    "Adam": 0.4986,
+    "AdamW": 0.4844
+  },
+  "best_optimizer": "Adam",
+  "best_epoch": 19,
+  "test": {
+    "category": {
+      "acc": 0.1548,
+      "macro_f1": 0.1214
+    },
+    "intent": {
+      "acc": 0.0437,
+      "macro_f1": 0.0696
+    },
+    "priority": {
+      "acc": 0.6116,
+      "macro_f1": 0.4456
+    },
+    "sentiment": {
+      "acc": 0.8333,
+      "macro_f1": 0.8285
+    },
+    "avg_macro_f1": 0.3663
+  }
+}

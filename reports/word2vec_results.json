@@ -1,0 +1,169 @@
+{
+  "vocab_size": 286,
+  "neighbours": {
+    "refund": [
+      [
+        "out",
+        0.57
+      ],
+      [
+        "requesting",
+        0.54
+      ],
+      [
+        "status",
+        0.53
+      ],
+      [
+        "failed",
+        0.53
+      ],
+      [
+        "transaction",
+        0.52
+      ]
+    ],
+    "invoice": [
+      [
+        "gst",
+        0.68
+      ],
+      [
+        "statement",
+        0.67
+      ],
+      [
+        "send",
+        0.65
+      ],
+      [
+        "tax",
+        0.64
+      ],
+      [
+        "paperwork",
+        0.62
+      ]
+    ],
+    "password": [
+      [
+        "arrives",
+        0.74
+      ],
+      [
+        "change",
+        0.69
+      ],
+      [
+        "invoice",
+        0.61
+      ],
+      [
+        "key",
+        0.59
+      ],
+      [
+        "otp",
+        0.59
+      ]
+    ],
+    "payment": [
+      [
+        "went",
+        0.62
+      ],
+      [
+        "will",
+        0.6
+      ],
+      [
+        "out",
+        0.57
+      ],
+      [
+        "phone",
+        0.56
+      ],
+      [
+        "through",
+        0.56
+      ]
+    ],
+    "cancel": [
+      [
+        "plug",
+        0.77
+      ],
+      [
+        "credited",
+        0.61
+      ],
+      [
+        "save",
+        0.61
+      ],
+      [
+        "longer",
+        0.61
+      ],
+      [
+        "crashes",
+        0.6
+      ]
+    ],
+    "integration": [
+      [
+        "licence",
+        0.92
+      ],
+      [
+        "purchase",
+        0.72
+      ],
+      [
+        "crashes",
+        0.71
+      ],
+      [
+        "coming",
+        0.59
+      ],
+      [
+        "every",
+        0.59
+      ]
+    ],
+    "disappointed": [
+      [
+        "have",
+        0.64
+      ],
+      [
+        "extremely",
+        0.6
+      ],
+      [
+        "time",
+        0.59
+      ],
+      [
+        "pending",
+        0.58
+      ],
+      [
+        "failed",
+        0.54
+      ]
+    ]
+  },
+  "classifier": {
+    "category": {
+      "test_accuracy": 0.4881,
+      "test_macro_f1": 0.398
+    },
+    "intent": {
+      "test_accuracy": 0.1151,
+      "test_macro_f1": 0.1471
+    }
+  }
+}

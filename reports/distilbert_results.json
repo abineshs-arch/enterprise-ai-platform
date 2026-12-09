@@ -1,0 +1,26 @@
+{
+  "model": "distilbert-base-uncased",
+  "epochs": 5,
+  "learning_rate": 5e-05,
+  "train_minutes": 9.2,
+  "test": {
+    "intent": {
+      "acc": 0.7183,
+      "macro_f1": 0.7087
+    },
+    "category": {
+      "acc": 0.7937,
+      "macro_f1": 0.7825
+    }
+  },
+  "intent_to_category": {
+    "cancel_subscription": "account",
+    "integration_help": "technical",
+    "invoice_request": "billing",
+    "password_reset": "account",
+    "payment_failed": "billing",
+    "refund_status": "refund",
+    "report_bug": "technical",
+    "request_refund": "refund"
+  }
+}
