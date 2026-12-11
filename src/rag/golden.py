@@ -1,0 +1,33 @@
+"""Golden evaluation set: 25 answerable questions + 3 that are NOT in the documents."""
+NO_INFO_EXPECTED = "NO_INFO"
+
+GOLDEN = [
+    ("How long do I have to ask for a refund on a monthly plan?", "Monthly plans get a full refund if requested within 14 days of the payment date."),
+    ("Can I get a refund on an annual plan?", "Annual plans get a pro-rated refund if requested within 30 days of purchase."),
+    ("How long does an approved refund take?", "Approved refunds are sent to the original payment method within 7 business days."),
+    ("I was charged twice. When will I get the extra money back?", "The extra amount is refunded within 3 business days after the billing team confirms the error."),
+    ("Can I get a refund for the Training Pack?", "Training Pack licences are non-refundable once the first live session has been attended."),
+    ("What does it cost to end a two-year contract early?", "An early termination fee of 20% of the remaining contract value."),
+    ("What happens to my data after I cancel?", "The account stays read-only for 60 days for export, then all data is permanently deleted."),
+    ("What is the uptime guarantee for Enterprise customers?", "99.9% monthly uptime for Enterprise."),
+    ("How fast do you respond to a High priority ticket?", "First response within 1 hour, 24x7 for Enterprise."),
+    ("How are service credits calculated?", "10% of the monthly fee for each 0.5% below the uptime target, up to 50%."),
+    ("Where is customer data stored?", "In India: primary data centre in Mumbai and backup in Hyderabad."),
+    ("How quickly are customers told about a data breach?", "Within 72 hours of a confirmed breach."),
+    ("How many wrong password attempts lock an account and for how long?", "5 wrong attempts lock the account for 30 minutes."),
+    ("How long is a password reset link valid?", "Password reset links are valid for 15 minutes."),
+    ("What happens if my payment fails?", "It is retried 3 times over 7 days, and the account is suspended if unpaid 10 days after the due date."),
+    ("What GST rate is added to invoices?", "GST at 18% is added to every invoice."),
+    ("Is phone support available on all plans?", "No, phone support is only for Enterprise customers."),
+    ("What is the API rate limit?", "600 requests per minute per account; above that requests get HTTP 429."),
+    ("How do I connect NovaBooks to Tally?", "Settings > Integrations > Tally, install the Tally Connector; it supports Tally Prime 4.0+ and syncs every 15 minutes."),
+    ("What is the maximum file size in Cloud Storage?", "The maximum single file size is 5 GB."),
+    ("How much does NovaCRM cost for SMB?", "599 INR per user per month."),
+    ("What discount do I get for annual billing?", "15% for annual billing and 25% for two-year contracts."),
+    ("What was the root cause of INC-2026-047?", "A payment-gateway timeout triggered automatic retries."),
+    ("What was new in version 5.4?", "Mandatory MFA for admin accounts and the new GST e-invoice format."),
+    ("What is the notice period to stop the Kaveri Foods contract renewing?", "30 days written notice."),
+    ("What is on the office canteen menu?", NO_INFO_EXPECTED),
+    ("Who is the CEO of NovaSuite?", NO_INFO_EXPECTED),
+    ("Do you have an iPhone app?", NO_INFO_EXPECTED),
+]
