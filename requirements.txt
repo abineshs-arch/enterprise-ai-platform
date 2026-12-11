@@ -117,6 +117,7 @@ pypdf==7.3.1
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-json-logger==4.2.0
+python-multipart==0.0.34
 pywinpty==3.1.2
 PyYAML==6.0.4
 pyzmq==27.3.0

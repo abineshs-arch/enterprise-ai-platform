@@ -1,0 +1,9 @@
+Arun Kumar | arun.k@example.com | +91 9123456780
+Electrical Maintenance Engineer, textile mill (4 years) - PLC maintenance, reports
+AI/ML course projects (2026):
+- Customer churn prediction with scikit-learn pipelines and XGBoost
+- DistilBERT support-ticket classifier (PyTorch, Hugging Face Trainer)
+- Hybrid RAG with Qdrant, BM25 and reranking, streaming FastAPI backend
+- ReAct agent with tool calling and human approval
+Skills: Python, pandas, SQL, Git, Docker (basic)
+Education: B.E. Electrical Engineering

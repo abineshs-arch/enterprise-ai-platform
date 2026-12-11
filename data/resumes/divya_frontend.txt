@@ -1,0 +1,5 @@
+Divya M | divya.m@example.com | +91 9988776655
+Frontend Developer, 3 years - React, TypeScript, Redux, CSS
+- Built dashboards for a fintech app; REST API integration; Jest testing
+Skills: JavaScript, React, Node.js basics, Git
+Education: B.Sc Computer Science
