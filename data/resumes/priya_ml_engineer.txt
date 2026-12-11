@@ -1,0 +1,7 @@
+Priya Raman | priya.raman@example.com | +91 9840012345
+ML Engineer, Zentek Analytics, Chennai (Jun 2023 - present, 2.5 years)
+- Fine-tuned DistilBERT with Hugging Face for ticket routing (F1 0.91)
+- Built a RAG assistant: Qdrant, Gemini API, FastAPI, Docker, deployed on GCP
+- Churn models with scikit-learn and XGBoost; SQL feature pipelines; Git and CI
+Skills: Python, pandas, PyTorch, Transformers, LLM APIs, RAGAS, PostgreSQL
+Education: B.Tech Computer Science (2023)

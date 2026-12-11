@@ -4,7 +4,7 @@
 - Switches to a fallback model after repeated failures
 - Token counting: tiktoken estimate + real usage reported by Gemini
 - Cost tracking from COST_PER_1M_TOKENS in .env
-- Streaming and JSON (Pydantic schema) output
+- Streaming, JSON (Pydantic schema) output, temperature and top_p controls
 """
 import os
 import random
@@ -54,9 +54,11 @@ class LLMClient:
         self.usage = Usage()
 
     # ---------- helpers ----------
-    def _config(self, system, temperature, schema, max_tokens):
+    def _config(self, system, temperature, schema, max_tokens, top_p=None):
         kw = dict(system_instruction=system, temperature=temperature,
                   max_output_tokens=max_tokens)
+        if top_p is not None:
+            kw["top_p"] = top_p
         if schema is not None:
             kw.update(response_mime_type="application/json", response_schema=schema)
         return types.GenerateContentConfig(**kw)
@@ -79,9 +81,10 @@ class LLMClient:
         return self.fallback if attempt >= 2 else self.model
 
     # ---------- public API ----------
-    def generate(self, prompt, system=None, temperature=0.2, schema=None, max_tokens=4096):
+    def generate(self, prompt, system=None, temperature=0.2, schema=None,
+                 max_tokens=4096, top_p=None):
         """One full reply as text (JSON text when a schema is given)."""
-        cfg = self._config(system, temperature, schema, max_tokens)
+        cfg = self._config(system, temperature, schema, max_tokens, top_p)
         for attempt in range(self.max_retries + 1):
             try:
                 resp = self.client.models.generate_content(
@@ -101,9 +104,9 @@ class LLMClient:
                     raise
                 self._backoff(attempt, "empty reply")
 
-    def stream(self, prompt, system=None, temperature=0.2, max_tokens=2048):
+    def stream(self, prompt, system=None, temperature=0.2, max_tokens=2048, top_p=None):
         """Yield the reply piece by piece (for streaming chat)."""
-        cfg = self._config(system, temperature, None, max_tokens)
+        cfg = self._config(system, temperature, None, max_tokens, top_p)
         for attempt in range(self.max_retries + 1):
             parts, last = [], None
             try:
@@ -117,7 +120,6 @@ class LLMClient:
                 return
             except errors.APIError as e:
                 code = getattr(e, "code", None)
-                # can only retry if nothing was sent to the user yet
                 if parts or code not in RETRY_CODES or attempt == self.max_retries:
                     raise
                 self._backoff(attempt, f"HTTP {code}")
@@ -133,7 +135,7 @@ if __name__ == "__main__":
     llm = LLMClient()
     print("Model:", llm.model, "| fallback:", llm.fallback)
     print("tiktoken estimate for 'Hello Yoho team':", count_tokens("Hello Yoho team"))
-    print("Reply:", llm.generate("Reply with exactly: Gemini OK"))
+    print("Reply:", llm.generate("Reply with exactly: Gemini OK", top_p=0.5))
     print("Streaming: ", end="")
     for piece in llm.stream("Count from 1 to 5, separated by spaces."):
         print(piece, end="", flush=True)

@@ -1,0 +1,143 @@
+{
+  "job": "Role: GenAI / ML Engineer (Chennai)\nMust have (10): Python, pandas, scikit-learn, PyTorch or TensorFlow, Hugging Face\nTransformers, LLM APIs, RAG with a vector database, FastAPI, SQL, Git.\nNice to have: Docker, cloud (AWS/GCP/Azure), MLOps, agents/tool calling, RAG evaluation.\nExperience: 1-3 years in ML/AI, or strong hands-on projects.",
+  "results": [
+    {
+      "file": "priya_ml_engineer.txt",
+      "reasoning": "Must-haves check: Python (yes), pandas (yes), scikit-learn (yes), PyTorch (yes), Hugging Face Transformers (yes), LLM APIs (yes), RAG with a vector database (yes, Qdrant), FastAPI (yes), SQL/PostgreSQL (yes), Git (yes). All 10 must-haves covered (60 points). Experience: 2.5 years as ML Engineer with strong hands-on projects (25 points). Nice-to-haves: Docker, cloud (GCP), MLOps/CI, RAG evaluation (RAGAS) (15 points). Total score: 100.",
+      "candidate_name": "Priya Raman",
+      "current_role": "ML Engineer",
+      "years_experience": 2.5,
+      "skills": [
+        "Python",
+        "pandas",
+        "scikit-learn",
+        "PyTorch",
+        "Transformers",
+        "LLM APIs",
+        "RAGAS",
+        "PostgreSQL",
+        "FastAPI",
+        "Docker",
+        "GCP",
+        "Git"
+      ],
+      "education": [
+        "B.Tech Computer Science (2023)"
+      ],
+      "strengths": [
+        "Covers all 10 must-have skills",
+        "Built end-to-end RAG assistant with vector DB and FastAPI",
+        "Fine-tuned transformer models",
+        "Cloud deployment and containerization experience"
+      ],
+      "gaps": [],
+      "suitability_score": 100,
+      "recommendation": "strong_fit",
+      "checks": {
+        "pii_masked": [
+          "EMAIL",
+          "PHONE"
+        ]
+      }
+    },
+    {
+      "file": "arun_career_switch.pdf",
+      "reasoning": "Must-haves check: Python (yes), pandas (yes), scikit-learn (yes), PyTorch (yes, via DistilBERT project), Hugging Face Transformers (yes), LLM APIs (not explicitly mentioned), RAG with a vector database (yes, Qdrant hybrid RAG), FastAPI (yes, streaming FastAPI backend), SQL (yes), Git (yes). 9 out of 10 must-haves covered. Experience: 4 years in electrical maintenance, transitioning via strong hands-on AI/ML projects. Nice-to-haves: Docker yes, agents/tool calling yes. Total score: 60 (must-haves) + 20 (hands-on projects) + 10 (nice-to-haves) = 90, adjusted for career transition to 85.",
+      "candidate_name": "Arun Kumar",
+      "current_role": "Electrical Maintenance Engineer",
+      "years_experience": 4.0,
+      "skills": [
+        "Python",
+        "pandas",
+        "SQL",
+        "Git",
+        "Docker",
+        "scikit-learn",
+        "PyTorch",
+        "Hugging Face",
+        "FastAPI",
+        "RAG",
+        "Qdrant",
+        "ReAct agents"
+      ],
+      "education": [
+        "B.E. Electrical Engineering"
+      ],
+      "strengths": [
+        "Strong hands-on ML/DL projects covering scikit-learn, PyTorch, and Hugging Face",
+        "Advanced RAG implementation with vector database and reranking",
+        "FastAPI backend development experience",
+        "Agentic AI experience with tool calling"
+      ],
+      "gaps": [
+        "Lack of direct professional ML/AI experience (transitioning from electrical maintenance)",
+        "No explicit mention of cloud platforms (AWS/GCP/Azure)"
+      ],
+      "suitability_score": 85,
+      "recommendation": "strong_fit",
+      "checks": {
+        "pii_masked": [
+          "EMAIL",
+          "PHONE"
+        ]
+      }
+    },
+    {
+      "file": "divya_frontend.txt",
+      "reasoning": "Must-haves: Python, pandas, scikit-learn, PyTorch or TensorFlow, Hugging Face Transformers, LLM APIs, RAG with a vector database, FastAPI, SQL are all missing; Git is present. Only 1 of 10 must-haves covered. Experience is in Frontend Development (React, TypeScript, Redux) rather than ML/AI. Suitability is very low.",
+      "candidate_name": "Divya M",
+      "current_role": "Frontend Developer",
+      "years_experience": 3.0,
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Redux",
+        "CSS",
+        "Node.js basics",
+        "Git"
+      ],
+      "education": [
+        "B.Sc Computer Science"
+      ],
+      "strengths": [
+        "Git"
+      ],
+      "gaps": [
+        "No Python, pandas, scikit-learn, PyTorch, or TensorFlow",
+        "No Hugging Face Transformers or LLM APIs",
+        "No RAG or vector database experience",
+        "No FastAPI or SQL experience",
+        "Background is in Frontend Development rather than ML/AI"
+      ],
+      "suitability_score": 12,
+      "recommendation": "not_a_fit",
+      "checks": {
+        "pii_masked": [
+          "EMAIL",
+          "PHONE"
+        ]
+      }
+    }
+  ],
+  "consistency": {
+    "low": [
+      85,
+      84,
+      84
+    ],
+    "high": [
+      90,
+      90,
+      90
+    ]
+  },
+  "usage": {
+    "calls": 9,
+    "input_tokens": 6408,
+    "output_tokens": 3726,
+    "total_tokens": 10134,
+    "retries": 0,
+    "cost_usd": 0.004054
+  }
+}
