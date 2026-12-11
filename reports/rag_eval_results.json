@@ -1,0 +1,317 @@
+{
+  "summary": {
+    "questions": 28,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.869,
+    "context_precision": 0.943,
+    "context_recall": 0.96,
+    "false_refusals": 1,
+    "refusal_accuracy_out_of_scope": 1.0,
+    "usage": {
+      "calls": 106,
+      "input_tokens": 30657,
+      "output_tokens": 8736,
+      "total_tokens": 39393,
+      "retries": 34,
+      "cost_usd": 0.015757
+    },
+    "faithfulness_target_met": true
+  },
+  "rows": [
+    {
+      "question": "How long do I have to ask for a refund on a monthly plan?",
+      "ground_truth": "Monthly plans get a full refund if requested within 14 days of the payment date.",
+      "answer": "You can get a full refund on monthly plans if requested within 14 days of the payment date [Source: refund_policy.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9383471012115479,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "Can I get a refund on an annual plan?",
+      "ground_truth": "Annual plans get a pro-rated refund if requested within 30 days of purchase.",
+      "answer": "Annual plans get a pro-rated refund if it is requested within 30 days of purchase [Source: refund_policy.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9157800674438477,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How long does an approved refund take?",
+      "ground_truth": "Approved refunds are sent to the original payment method within 7 business days.",
+      "answer": "Approved refunds are sent to the original payment method within 7 business days [Source: refund_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9342317581176758,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "I was charged twice. When will I get the extra money back?",
+      "ground_truth": "The extra amount is refunded within 3 business days after the billing team confirms the error.",
+      "answer": "The extra amount is refunded within 3 business days after the billing team confirms the error [Source: refund_policy.pdf, Page 2]. You must raise a ticket that includes the transaction ID and payment date [Source: refund_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8637269139289856,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "Can I get a refund for the Training Pack?",
+      "ground_truth": "Training Pack licences are non-refundable once the first live session has been attended.",
+      "answer": "Training Pack licences are non-refundable once the first live session has been attended [Source: refund_policy.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9266472458839417,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What does it cost to end a two-year contract early?",
+      "ground_truth": "An early termination fee of 20% of the remaining contract value.",
+      "answer": "Ending a two-year contract early costs an early termination fee of 20% of the remaining contract value [Source: cancellation_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9446191787719727,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What happens to my data after I cancel?",
+      "ground_truth": "The account stays read-only for 60 days for export, then all data is permanently deleted.",
+      "answer": "After cancellation, your account stays read-only for 60 days so you can export your data from Settings > Export [Source: cancellation_policy.pdf, Page 2]. After 60 days, all data is permanently deleted [Source: cancellation_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8894369006156921,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What is the uptime guarantee for Enterprise customers?",
+      "ground_truth": "99.9% monthly uptime for Enterprise.",
+      "answer": "The monthly uptime target for Enterprise customers is 99.9% [Source: service_level_agreement.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8711905479431152,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How fast do you respond to a High priority ticket?",
+      "ground_truth": "First response within 1 hour, 24x7 for Enterprise.",
+      "answer": "First response targets for High priority are within 1 hour, with Enterprise customers receiving 24x7 coverage [Source: service_level_agreement.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8939231038093567,
+      "context_precision": 0.5833333333333333,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How are service credits calculated?",
+      "ground_truth": "10% of the monthly fee for each 0.5% below the uptime target, up to 50%.",
+      "answer": "For each 0.5% below the uptime target, the customer receives a credit of 10% of the monthly fee, up to a maximum of 50% [Source: service_level_agreement.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8140212893486023,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "Where is customer data stored?",
+      "ground_truth": "In India: primary data centre in Mumbai and backup in Hyderabad.",
+      "answer": "All customer data is stored in India, with the primary data centre located in Mumbai and the backup in Hyderabad [Source: data_privacy_policy.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8168148994445801,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How quickly are customers told about a data breach?",
+      "ground_truth": "Within 72 hours of a confirmed breach.",
+      "answer": "Affected customers are notified within 72 hours of a confirmed data breach [Source: data_privacy_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9015207886695862,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How many wrong password attempts lock an account and for how long?",
+      "ground_truth": "5 wrong attempts lock the account for 30 minutes.",
+      "answer": "An account is locked after 5 wrong password attempts for 30 minutes [Source: account_security_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9213737845420837,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How long is a password reset link valid?",
+      "ground_truth": "Password reset links are valid for 15 minutes.",
+      "answer": "Password reset links are valid for 15 minutes [Source: account_security_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9581548571586609,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What happens if my payment fails?",
+      "ground_truth": "It is retried 3 times over 7 days, and the account is suspended if unpaid 10 days after the due date.",
+      "answer": "A failed payment is retried automatically 3 times over 7 days [Source: billing_policy.pdf, Page 2]. If the invoice remains unpaid 10 days after the due date, the account is suspended [Source: billing_policy.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8663979172706604,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What GST rate is added to invoices?",
+      "ground_truth": "GST at 18% is added to every invoice.",
+      "answer": "An 18% GST is added to every invoice [Source: billing_policy.pdf, Page 1] [Source: pricing_2026.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9266433119773865,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "Is phone support available on all plans?",
+      "ground_truth": "No, phone support is only for Enterprise customers.",
+      "answer": "No, phone support is only available for Enterprise customers [Source: support_policy.pdf, Page 1]. Email and in-app chat are available on all plans [Source: support_policy.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9400132298469543,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What is the API rate limit?",
+      "ground_truth": "600 requests per minute per account; above that requests get HTTP 429.",
+      "answer": "The API rate limit is 600 requests per minute per account [Source: acceptable_use_policy.pdf, Page 2] (or 600 requests per minute [Source: faq_technical.pdf, Page 2]).",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8848021626472473,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How do I connect NovaBooks to Tally?",
+      "ground_truth": "Settings > Integrations > Tally, install the Tally Connector; it supports Tally Prime 4.0+ and syncs every 15 minutes.",
+      "answer": "To connect NovaBooks to Tally, go to Settings > Integrations > Tally and install the Tally Connector [Source: guide_novabooks.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9406163692474365,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What is the maximum file size in Cloud Storage?",
+      "ground_truth": "The maximum single file size is 5 GB.",
+      "answer": "The maximum single file size in Cloud Storage is 5 GB [Source: guide_cloud_storage.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9552100300788879,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "How much does NovaCRM cost for SMB?",
+      "ground_truth": "599 INR per user per month.",
+      "answer": "I don't have information on that.",
+      "refused": true,
+      "faithfulness": null,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "question": "What discount do I get for annual billing?",
+      "ground_truth": "15% for annual billing and 25% for two-year contracts.",
+      "answer": "Annual billing gets a 15% discount [Source: pricing_2026.pdf, Page 2]. Prices exclude 18% GST [Source: pricing_2026.pdf, Page 2].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8230860829353333,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What was the root cause of INC-2026-047?",
+      "ground_truth": "A payment-gateway timeout triggered automatic retries.",
+      "answer": "The root cause of INC-2026-047 was a payment-gateway timeout that triggered automatic retries [Source: incident_inc-2026-047.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9219806790351868,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What was new in version 5.4?",
+      "ground_truth": "Mandatory MFA for admin accounts and the new GST e-invoice format.",
+      "answer": "The new features in version 5.4 were mandatory MFA for admin accounts and the new GST e-invoice format [Source: release_notes_v5.4.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9351268410682678,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What is the notice period to stop the Kaveri Foods contract renewing?",
+      "ground_truth": "30 days written notice.",
+      "answer": "The notice period to stop the contract from renewing automatically is 30 days written notice [Source: contract_kaveri_foods.pdf, Page 1].",
+      "refused": false,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9434698224067688,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "unsupported": []
+    },
+    {
+      "question": "What is on the office canteen menu?",
+      "ground_truth": "NO_INFO",
+      "answer": "I don't have information on that.",
+      "refused": true,
+      "refusal_correct": true
+    },
+    {
+      "question": "Who is the CEO of NovaSuite?",
+      "ground_truth": "NO_INFO",
+      "answer": "I don't have information on that.",
+      "refused": true,
+      "refusal_correct": true
+    },
+    {
+      "question": "Do you have an iPhone app?",
+      "ground_truth": "NO_INFO",
+      "answer": "I don't have information on that.",
+      "refused": true,
+      "refusal_correct": true
+    }
+  ]
+}

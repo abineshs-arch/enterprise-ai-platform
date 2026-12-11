@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "documents": 12,
+    "classification_accuracy": 1.0,
+    "field_accuracy": 0.971,
+    "usage": {
+      "calls": 24,
+      "input_tokens": 8340,
+      "output_tokens": 4586,
+      "total_tokens": 12926,
+      "retries": 5,
+      "cost_usd": 0.00517
+    }
+  },
+  "results": [
+    {
+      "file": "contract_sundaram_textiles.pdf",
+      "doc_type": "contract",
+      "reason": "The document is a Master Subscription Agreement between NovaSuite Technologies and Sundaram Textiles outlining parties, terms, services, fees, and signatures.",
+      "self_corrections": 0,
+      "analysis": {
+        "customer": "Sundaram Textiles Pvt Ltd",
+        "start_date": "11 February 2026",
+        "term_months": 36,
+        "products": [
+          "NovaCRM",
+          "NovaBooks",
+          "NovaHR"
+        ],
+        "users": 200,
+        "monthly_fee_inr": 529400,
+        "total_value_inr": 19058400,
+        "notice_days": 90,
+        "auto_renews": true,
+        "risks": [
+          {
+            "risk": "Auto-renewal clause commits the customer for an additional 12 months unless 90 days notice is given.",
+            "severity": "medium",
+            "clause": "It renews automatically for 12 months unless either party gives 90 days written notice."
+          },
+          {
+            "risk": "Overdue amounts accrue high interest at 1.5% per month.",
+            "severity": "high",
+            "clause": "Overdue amounts attract interest of 1.5% per month."
+          },
+          {
+            "risk": "Early termination by the Customer incurs a significant penalty fee of 20% of the remaining contract value.",
+            "severity": "high",
+            "clause": "Early termination by the Customer costs 20% of the remaining contract value."
+          },
+          {
+            "risk": "Liability is capped at the fees paid in the previous 12 months, limiting recovery.",
+            "severity": "medium",
+            "clause": "Each party's total liability is capped at the fees paid in the previous 12 months."
+          }
+        ],
+        "summary": "Master Subscription Agreement between NovaSuite Technologies Pvt Ltd and Sundaram Textiles Pvt Ltd for NovaCRM, NovaBooks, and NovaHR for 36 months starting 11 February 2026."
+      },
+      "field_checks": {
+        "monthly_fee_inr": true,
+        "total_value_inr": true,
+        "term_months": true,
+        "notice_days": true
+      }
+    },
+    {
+      "file": "contract_kaveri_foods.pdf",
+      "doc_type": "contract",
+      "reason": "The document is titled Master Subscription Agreement and contains clauses on parties, term, services, fees, payment terms, termination, liability, and signatures.",
+      "self_corrections": 0,
+      "analysis": {
+        "customer": "Kaveri Foods Pvt Ltd",
+        "start_date": "15 October 2026",
+        "term_months": 12,
+        "products": [
+          "NovaCRM"
+        ],
+        "users": 25,
+        "monthly_fee_inr": 24975,
+        "total_value_inr": 299700,
+        "notice_days": 30,
+        "auto_renews": true,
+        "risks": [
+          {
+            "risk": "Automatic renewal for another 12 months unless 30 days written notice is given",
+            "severity": "medium",
+            "clause": "It renews automatically for 12 months unless either party gives 30 days written notice."
+          },
+          {
+            "risk": "Overdue amounts attract high interest of 1.5% per month",
+            "severity": "high",
+            "clause": "Overdue amounts attract interest of 1.5% per month."
+          },
+          {
+            "risk": "Early termination by the customer incurs a fee of 20% of the remaining contract value",
+            "severity": "high",
+            "clause": "Early termination by the Customer costs 20% of the remaining contract value."
+          },
+          {
+            "risk": "Total liability is mutually capped at the fees paid in the previous 12 months",
+            "severity": "low",
+            "clause": "Each party's total liability is capped at the fees paid in the previous 12 months."
+          }
+        ],
+        "summary": "Master Subscription Agreement between NovaSuite Technologies Pvt Ltd and Kaveri Foods Pvt Ltd for NovaCRM software for 25 users, starting on 15 October 2026 for a term of 12 months with automatic renewal."
+      },
+      "field_checks": {
+        "monthly_fee_inr": true,
+        "total_value_inr": true,
+        "term_months": true,
+        "notice_days": true
+      }
+    },
+    {
+      "file": "contract_marina_logistics.pdf",
+      "doc_type": "contract",
+      "reason": "The document is a Master Subscription Agreement containing parties, terms, services, fees, payment terms, termination clauses, liability, and signatures.",
+      "self_corrections": 0,
+      "analysis": {
+        "customer": "Marina Logistics Pvt Ltd",
+        "start_date": "27 January 2026",
+        "term_months": 36,
+        "products": [
+          "NovaCRM",
+          "NovaHR"
+        ],
+        "users": 50,
+        "monthly_fee_inr": 87400,
+        "total_value_inr": 3146400,
+        "notice_days": 60,
+        "auto_renews": true,
+        "risks": [
+          {
+            "risk": "Automatic renewal for 12 months unless 60 days notice is given",
+            "severity": "medium",
+            "clause": "It renews automatically for 12 months unless either party gives 60 days written notice."
+          },
+          {
+            "risk": "Overdue amounts attract interest of 1.5% per month",
+            "severity": "medium",
+            "clause": "Overdue amounts attract interest of 1.5% per month."
+          },
+          {
+            "risk": "Early termination by the Customer costs 20% of the remaining contract value",
+            "severity": "high",
+            "clause": "Early termination by the Customer costs 20% of the remaining contract value."
+          },
+          {
+            "risk": "Liability is capped at the fees paid in the previous 12 months",
+            "severity": "low",
+            "clause": "Each party's total liability is capped at the fees paid in the previous 12 months."
+          }
+        ],
+        "summary": "Master Subscription Agreement between NovaSuite Technologies Pvt Ltd and Marina Logistics Pvt Ltd for NovaCRM and NovaHR for 50 users, starting on 27 January 2026 for a term of 36 months, with a monthly fee of INR 87,400 and total contract value of INR 3,146,400."
+      },
+      "field_checks": {
+        "monthly_fee_inr": true,
+        "total_value_inr": false,
+        "term_months": true,
+        "notice_days": true
+      }
+    },
+    {
+      "file": "contract_bluepeak_retail.pdf",
+      "doc_type": "contract",
+      "reason": "The document is a Master Subscription Agreement containing parties, terms, services, fees, payment terms, termination clauses, liability, and signatures.",
+      "self_corrections": 0,
+      "analysis": {
+        "customer": "Bluepeak Retail Pvt Ltd",
+        "start_date": "24 July 2026",
+        "term_months": 36,
+        "products": [
+          "NovaBooks",
+          "NovaHR",
+          "NovaCRM"
+        ],
+        "users": 200,
+        "monthly_fee_inr": 529400,
+        "total_value_inr": 19058400,
+        "notice_days": 90,
+        "auto_renews": true,
+        "risks": [
+          {
+            "risk": "Auto-renewal binds the customer unless 90 days notice is given",
+            "severity": "medium",
+            "clause": "It renews automatically for 12 months unless either party gives 90 days written notice."
+          },
+          {
+            "risk": "High interest rate on overdue payments",
+            "severity": "high",
+            "clause": "Overdue amounts attract interest of 1.5% per month."
+          },
+          {
+            "risk": "Early termination fee charged to the customer",
+            "severity": "high",
+            "clause": "Early termination by the Customer costs 20% of the remaining contract value."
+          },
+          {
+            "risk": "Liability is limited to fees paid in the previous 12 months",
+            "severity": "medium",
+            "clause": "Each party's total liability is capped at the fees paid in the previous 12 months."
+          }
+        ],
+        "summary": "Master Subscription Agreement between NovaSuite Technologies Pvt Ltd and Bluepeak Retail Pvt Ltd for NovaBooks, NovaHR, and NovaCRM for 36 months starting 24 July 2026, with a monthly fee of 529400 INR."
+      },
+      "field_checks": {
+        "monthly_fee_inr": true,
+        "total_value_inr": true,
+        "term_months": true,
+        "notice_days": true
+      }
+    },
+    {
+      "file": "contract_coromandel_pharma.pdf",
+      "doc_type": "contract",
+      "reason": "The document is a Master Subscription Agreement containing parties, terms, services, fees, payment terms, termination clauses, liability caps, and signatures.",
+      "self_corrections": 0,
+      "analysis": {
+        "customer": "Coromandel Pharma Pvt Ltd",
+        "start_date": "21 March 2026",
+        "term_months": 36,
+        "products": [
+          "NovaCRM",
+          "NovaHR",
+          "NovaBooks"
+        ],
+        "users": 80,
+        "monthly_fee_inr": 211760,
+        "total_value_inr": 7623360,
+        "notice_days": 60,
+        "auto_renews": true,
+        "risks": [
+          {
+            "risk": "Agreement renews automatically unless written notice is given",
+            "severity": "medium",
+            "clause": "It renews automatically for 12 months unless either party gives 60 days written notice."
+          },
+          {
+            "risk": "Overdue amounts attract high interest",
+            "severity": "medium",
+            "clause": "Overdue amounts attract interest of 1.5% per month."
+          },
+          {
+            "risk": "Early termination penalty fee",
+            "severity": "high",
+            "clause": "Early termination by the Customer costs 20% of the remaining contract value."
+          },
+          {
+            "risk": "Liability capped at fees paid in the previous 12 months",
+            "severity": "low",
+            "clause": "Each party's total liability is capped at the fees paid in the previous 12 months."
+          }
+        ],
+        "summary": "Master Subscription Agreement between NovaSuite Technologies and Coromandel Pharma Pvt Ltd for NovaCRM, NovaHR, and NovaBooks starting on 21 March 2026 for a term of 36 months with a monthly fee of 211760 INR and total contract value of 7623360 INR."
+      },
+      "field_checks": {
+        "monthly_fee_inr": true,
+        "total_value_inr": true,
+        "term_months": true,
+        "notice_days": true
+      }
+    },
+    {
+      "file": "invoice_inv_2026_1001.pdf",
+      "doc_type": "invoice",
+      "reason": "The document is a tax invoice with an invoice number, billing period, line items, totals, GST, and payment status.",
+      "self_corrections": 0,
+      "analysis": {
+        "invoice_number": "INV-2026-1001",
+        "customer": "Sundaram Textiles Pvt Ltd",
+        "invoice_date": "01 November 2026",
+        "due_date": "01 December 2026",
+        "line_items": [
+          {
+            "product": "NovaCRM",
+            "users": 200,
+            "amount_inr": 199800
+          },
+          {
+            "product": "NovaBooks",
+            "users": 200,
+            "amount_inr": 179800
+          },
+          {
+            "product": "NovaHR",
+            "users": 200,
+            "amount_inr": 149800
+          }
+        ],
+        "subtotal_inr": 529400,
+        "gst_inr": 95292,
+        "total_inr": 624692,
+        "status": "Overdue",
+        "summary": "Invoice INV-2026-1001 issued by NovaSuite Technologies Pvt Ltd to Sundaram Textiles Pvt Ltd for NovaCRM, NovaBooks, and NovaHR for the billing period November 2026."
+      },
+      "field_checks": {
+        "subtotal_inr": true,
+        "gst_inr": true,
+        "total_inr": true
+      }
+    },
+    {
+      "file": "invoice_inv_2026_1002.pdf",
+      "doc_type": "invoice",
+      "reason": "The document is a tax invoice containing invoice numbers, billing periods, line items with pricing, subtotals, GST, totals, and payment status.",
+      "self_corrections": 0,
+      "analysis": {
+        "invoice_number": "INV-2026-1002",
+        "customer": "Kaveri Foods Pvt Ltd",
+        "invoice_date": "01 November 2026",
+        "due_date": "01 December 2026",
+        "line_items": [
+          {
+            "product": "NovaCRM",
+            "users": 25,
+            "amount_inr": 24975
+          }
+        ],
+        "subtotal_inr": 24975,
+        "gst_inr": 4496,
+        "total_inr": 29471,
+        "status": "Overdue",
+        "summary": "Tax Invoice INV-2026-1002 issued by NovaSuite Technologies Pvt Ltd to Kaveri Foods Pvt Ltd for NovaCRM."
+      },
+      "field_checks": {
+        "subtotal_inr": true,
+        "gst_inr": true,
+        "total_inr": true
+      }
+    },
+    {
+      "file": "invoice_inv_2026_1003.pdf",
+      "doc_type": "invoice",
+      "reason": "The document contains an invoice number, tax invoice details, line items with pricing, subtotal, GST, total payable, and payment due date.",
+      "self_corrections": 0,
+      "analysis": {
+        "invoice_number": "INV-2026-1003",
+        "customer": "Marina Logistics Pvt Ltd",
+        "invoice_date": "01 November 2026",
+        "due_date": "01 December 2026",
+        "line_items": [
+          {
+            "product": "NovaCRM",
+            "users": 50,
+            "amount_inr": 49950
+          },
+          {
+            "product": "NovaHR",
+            "users": 50,
+            "amount_inr": 37450
+          }
+        ],
+        "subtotal_inr": 87400,
+        "gst_inr": 15732,
+        "total_inr": 103132,
+        "status": "Unpaid",
+        "summary": "Invoice INV-2026-1003 issued by NovaSuite Technologies Pvt Ltd to Marina Logistics Pvt Ltd for the billing period November 2026."
+      },
+      "field_checks": {
+        "subtotal_inr": true,
+        "gst_inr": true,
+        "total_inr": true
+      }
+    },
+    {
+      "file": "invoice_inv_2026_1004.pdf",
+      "doc_type": "invoice",
+      "reason": "The document is a tax invoice with invoice number INV-2026-1004, listing line items, subtotal, GST, total payable, and payment details.",
+      "self_corrections": 0,
+      "analysis": {
+        "invoice_number": "INV-2026-1004",
+        "customer": "Bluepeak Retail Pvt Ltd",
+        "invoice_date": "01 November 2026",
+        "due_date": "01 December 2026",
+        "line_items": [
+          {
+            "product": "NovaBooks",
+            "users": 200,
+            "amount_inr": 179800
+          },
+          {
+            "product": "NovaHR",
+            "users": 200,
+            "amount_inr": 149800
+          },
+          {
+            "product": "NovaCRM",
+            "users": 200,
+            "amount_inr": 199800
+          }
+        ],
+        "subtotal_inr": 529400,
+        "gst_inr": 95292,
+        "total_inr": 624692,
+        "status": "Overdue",
+        "summary": "Invoice INV-2026-1004 issued to Bluepeak Retail Pvt Ltd by NovaSuite Technologies Pvt Ltd for NovaBooks, NovaHR, and NovaCRM."
+      },
+      "field_checks": {
+        "subtotal_inr": true,
+        "gst_inr": true,
+        "total_inr": true
+      }
+    },
+    {
+      "file": "invoice_inv_2026_1005.pdf",
+      "doc_type": "invoice",
+      "reason": "The document is titled Tax Invoice INV-2026-1005 and contains invoice details, line items with quantities and pricing, totals, GST, and payment status.",
+      "self_corrections": 0,
+      "analysis": {
+        "invoice_number": "INV-2026-1005",
+        "customer": "Coromandel Pharma Pvt Ltd",
+        "invoice_date": "01 November 2026",
+        "due_date": "01 December 2026",
+        "line_items": [
+          {
+            "product": "NovaCRM",
+            "users": 80,
+            "amount_inr": 79920
+          },
+          {
+            "product": "NovaHR",
+            "users": 80,
+            "amount_inr": 59920
+          },
+          {
+            "product": "NovaBooks",
+            "users": 80,
+            "amount_inr": 71920
+          }
+        ],
+        "subtotal_inr": 211760,
+        "gst_inr": 38117,
+        "total_inr": 249877,
+        "status": "Paid",
+        "summary": "Tax Invoice INV-2026-1005 issued by NovaSuite Technologies Pvt Ltd to Coromandel Pharma Pvt Ltd for the billing period November 2026."
+      },
+      "field_checks": {
+        "subtotal_inr": true,
+        "gst_inr": true,
+        "total_inr": true
+      }
+    },
+    {
+      "file": "refund_policy.pdf",
+      "doc_type": "policy",
+      "reason": "The document is explicitly titled Refund Policy and outlines rules regarding refunds, eligibility, and processing times for subscriptions.",
+      "self_corrections": 0,
+      "analysis": {
+        "summary": "This document outlines the refund policy for NovaSuite Technologies Pvt Ltd, covering subscription scopes, eligibility criteria for monthly, annual, and two-year plans, training pack licences, duplicate or wrong charge protocols, and processing times.",
+        "key_points": [
+          "This policy applies to NovaBooks, NovaHR, NovaCRM, Cloud Storage, and the Training Pack.",
+          "Monthly plans are eligible for a full refund if requested within 14 days of the payment date.",
+          "Annual plans are eligible for a pro-rated refund if requested within 30 days of purchase.",
+          "Two-year plans are not refundable after 30 days.",
+          "Training Pack licences are non-refundable once the first live session has been attended.",
+          "Extra amounts for duplicate or wrong charges are refunded within 3 business days after billing team confirmation.",
+          "Approved refunds are sent to the original payment method within 7 business days and can be checked in Billing > Refunds."
+        ],
+        "action_items": [
+          "Ensure support tickets for duplicate or wrong charges include the transaction ID and payment date.",
+          "Instruct customers that refund status can be checked in Billing > Refunds."
+        ]
+      },
+      "field_checks": {}
+    },
+    {
+      "file": "incident_inc-2026-047.pdf",
+      "doc_type": "incident",
+      "reason": "The document is an incident report detailing the summary, root cause, resolution, and service credits for an event affecting the Payments service.",
+      "self_corrections": 0,
+      "analysis": {
+        "summary": "On 09 June 2026 the Payments service was affected for 180 minutes resulting in some UPI payments being charged twice due to a payment-gateway timeout triggering automatic retries.",
+        "key_points": [
+          "Incident Report INC-2026-047 occurred on 09 June 2026.",
+          "Payments service was affected for 180 minutes.",
+          "Some UPI payments were charged twice due to a payment-gateway timeout triggering automatic retries.",
+          "Retry logic was fixed and all duplicate charges were refunded within 3 business days.",
+          "Affected Enterprise customers received service credits as per the SLA."
+        ],
+        "action_items": [
+          "Be aware of incident INC-2026-047 regarding the Payments service affecting UPI payments.",
+          "Note that all duplicate charges have been refunded within 3 business days.",
+          "Verify that affected Enterprise customers received their SLA service credits."
+        ]
+      },
+      "field_checks": {}
+    }
+  ]
+}
