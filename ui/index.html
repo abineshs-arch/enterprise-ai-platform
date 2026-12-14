@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise AI Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Enterprise AI Platform <span>NovaSuite operations console</span></h1>
+    <div class="conn">
+      <input id="apiUrl" aria-label="API URL">
+      <input id="apiKey" type="password" placeholder="x-api-key" aria-label="API key">
+      <button id="saveKey">Connect</button>
+      <span id="health" class="pill">checking...</span>
+    </div>
+  </header>
+
+  <nav>
+    <button class="tab active" data-tab="chat">Chat (RAG)</button>
+    <button class="tab" data-tab="search">Search</button>
+    <button class="tab" data-tab="agent">Agent + Approvals</button>
+  </nav>
+
+  <main>
+    <section id="chat" class="panel active">
+      <div class="row">
+        <label>Session <input id="sessionId" value="ui-demo"></label>
+        <button id="newChat" class="ghost" type="button">New chat</button>
+      </div>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="chatForm" class="composer">
+        <input id="chatInput" placeholder="Ask about policies, contracts, invoices..." autocomplete="off">
+        <button>Send</button>
+      </form>
+    </section>
+
+    <section id="search" class="panel">
+      <form id="searchForm" class="composer">
+        <input id="searchInput" placeholder="Search the knowledge base" autocomplete="off">
+        <select id="topK" aria-label="Top K"><option>3</option><option selected>5</option><option>10</option></select>
+        <button>Search</button>
+      </form>
+      <div id="searchMeta" class="meta"></div>
+      <div id="results"></div>
+    </section>
+
+    <section id="agent" class="panel">
+      <form id="agentForm" class="agent-form">
+        <textarea id="goal" rows="3">Check the churn risk of customer C00074, draft and send a short retention email to them, and update their CRM status to contacted with a follow-up 7 days from today.</textarea>
+        <div class="row">
+          <label>Reviewer <input id="reviewer" value="manager"></label>
+          <button id="runBtn">Run agent</button>
+        </div>
+      </form>
+      <div id="agentStatus" class="meta"></div>
+      <div id="pending"></div>
+      <div id="final" class="final"></div>
+      <ol id="steps" class="steps"></ol>
+      <details><summary>Audit log</summary><ul id="audit" class="audit"></ul></details>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
