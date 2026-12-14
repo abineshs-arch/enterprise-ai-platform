@@ -100,6 +100,4 @@ All routes except /health need the `x-api-key` header; rate limit 30/min per key
 ## Project structure
 `src/ingestion` data pipeline · `src/ml` models · `src/nlp` ticket NLP · `src/llm` Gemini client and
 analysers · `src/rag` documents, retrieval, memory, evaluation · `src/agent` agent, tools, guards,
-storage · `api` FastAPI · `ui` web UI · `tests` pytest · `reports` results and charts · `docs` briefs.# Enterprise AI Customer Intelligence & Operations Platform
-
-Work in progress - full documentation comes at the end.
+storage · `api` FastAPI · `ui` web UI · `tests` pytest · `reports` results and charts · `docs` briefs.
